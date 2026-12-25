@@ -1,3 +1,10 @@
+<a href="https://umd.edu/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.cs.umd.edu/sites/all/themes/cs_gogo/images/dept_logo_reversed.png">
+    <img alt="University of Maryland" src="https://umd-main.files.svdcdn.com/production/umd/logos/default/primary-logo-dark.svg" width="280">
+  </picture>
+</a>
+
 # FROOT AI Systems Lab
 
 We are a systems research group at the University of Maryland, College Park, working on AI systems, data systems, networking, and security.
